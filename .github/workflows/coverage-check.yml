@@ -164,7 +164,7 @@ jobs:
       - name: Post coverage report comment
         # Dependabot runs always get a read-only token, whatever is asked for above.
         if: github.actor != 'dependabot[bot]'
-        uses: marocchino/sticky-pull-request-comment@v2
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           header: test-coverage
           path: coverage-report.md
